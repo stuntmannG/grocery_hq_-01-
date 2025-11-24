@@ -1,4 +1,22 @@
-.auth-wrapper{min-height:100vh;display:flex;align-items:center;justify-content:center;position:relative;}
+
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+
+ 
+  background: linear-gradient(to bottom right, #f9fdff, #e6f7ff);
+} 
+
+.corner-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  font-size: 100px; 
+}
+
 .auth-card{width:min(92vw,420px);background:#fff;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.1);padding:24px;z-index:1;}
 .tabs{display:flex;gap:8px;margin-bottom:16px;}
 .tab{flex:1;padding:10px 12px;border-radius:12px;border:1px solid #e6e6e6;background:#fafafa;cursor:pointer;font-weight:600;}

@@ -11,14 +11,6 @@ const firebaseConfig = {
   appId: process.env.REACT_APP_FIREBASE_APP_ID,
 };
 
-const missing = Object.entries(firebaseConfig).filter(([,v]) => !v).map(([k]) => k);
-if (missing.length) {
-  throw new Error(
-    `Missing Firebase env vars: ${missing.join(", ")}. ` +
-    `Create .env.local at project root and restart 'npm start'.`
-  );
-}
-
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
 export const db = getFirestore(app);

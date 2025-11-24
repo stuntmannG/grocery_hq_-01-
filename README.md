@@ -1,5 +1,5 @@
 
-Google Custom Search app with **Firebase  **Firestore**, with a **2‑CX (API keys) engine selector**.
+Google Custom Search app with Firebase with a 2‑CX (API keys) engine selector.
 
 
 ```
