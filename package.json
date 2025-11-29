@@ -1,7 +1,7 @@
 {
   "name": "grocery_hq_db",
   "version": "1.0.0",
-  "homepage": "https://stuntmannG.github.io/grocery_hq_db",
+  "homepage": ".",
   "private": true,
   "scripts": {
     "start": "react-scripts start",
